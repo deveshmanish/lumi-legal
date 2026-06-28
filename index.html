@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumi — Privacy Policy</title>
+<style>
+  :root{--bg:#f7f5ff;--surface:#fff;--ink:#221b3a;--muted:#6b6488;--accent:#7a4fff;--peach:#ff8c6b}
+  @media(prefers-color-scheme:dark){:root{--bg:#14121f;--surface:#1e1b2e;--ink:#f4f1fb;--muted:#a59fbe;--accent:#b99bff;--peach:#ffb59e}}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 22px 80px}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+  .moon{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 32% 32%,var(--accent),var(--peach));box-shadow:0 0 26px -4px var(--accent);position:relative;flex:0 0 auto}
+  .moon:after{content:"";position:absolute;width:30px;height:30px;border-radius:50%;background:var(--bg);top:4px;left:12px}
+  h1{font-size:1.9rem;margin:.2em 0}
+  h2{font-size:1.2rem;margin-top:2em;color:var(--accent)}
+  .muted{color:var(--muted)}
+  .pill{display:inline-block;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);padding:3px 12px;border-radius:999px;font-size:.82rem;font-weight:600;margin:2px 6px 2px 0}
+  a{color:var(--accent)}
+  .card{background:var(--surface);border-radius:18px;padding:20px 24px;margin-top:18px;box-shadow:0 8px 28px -10px rgba(0,0,0,.18)}
+  code{background:color-mix(in srgb,var(--accent) 12%,transparent);padding:1px 6px;border-radius:6px}
+  footer{margin-top:48px;color:var(--muted);font-size:.86rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="moon"></div><div><h1>Lumi Privacy Policy</h1><div class="muted">Last updated: 28 June 2026</div></div></header>
+
+  <p>Lumi is a baby growth &amp; daily-care tracker for parents. It is built to be <strong>private by design</strong>: your family's data stays on your device.</p>
+  <div>
+    <span class="pill">No account</span><span class="pill">No servers</span><span class="pill">No tracking</span><span class="pill">No ads</span><span class="pill">Offline-first</span>
+  </div>
+
+  <h2>The short version</h2>
+  <div class="card">
+    <p>Lumi does <strong>not</strong> collect, transmit, sell, or share your personal data. There is no sign-up and no Lumi account. Everything you enter — your baby's profile, growth measurements, feeds, sleep, diapers, milestones, vaccinations, health notes, and photos — is stored <strong>only on your device</strong>, in an encrypted local database. We cannot see it, because it never reaches us.</p>
+  </div>
+
+  <h2>What data Lumi stores (on your device only)</h2>
+  <ul>
+    <li><strong>Baby profile:</strong> name, date of birth, sex (used to pick the right growth standards).</li>
+    <li><strong>Care logs:</strong> feeds, sleep, diapers, pumping, medicine, temperature.</li>
+    <li><strong>Growth:</strong> weight, height, head circumference, and the percentiles Lumi computes locally.</li>
+    <li><strong>Milestones, teething, vaccinations</strong> (including the dates you record).</li>
+    <li><strong>Health notes</strong> and <strong>memories</strong> (photos and captions you add).</li>
+  </ul>
+  <p class="muted">All of the above is saved in an encrypted on-device database and never leaves your phone unless <em>you</em> explicitly export or share it.</p>
+
+  <h2>Permissions Lumi may ask for</h2>
+  <ul>
+    <li><strong>Camera / Photos</strong> — only when you choose to add a memory photo or use Smart Capture. Image text recognition (OCR) runs <strong>entirely on your device</strong> using Google ML Kit's on-device models; images are not uploaded.</li>
+    <li><strong>Notifications</strong> — to remind you about vaccinations and care. Reminders are scheduled locally on your device.</li>
+    <li><strong>Biometric / device lock</strong> — optional, to lock the app. Handled by your device; Lumi never sees your PIN or biometrics.</li>
+  </ul>
+
+  <h2>Optional online features</h2>
+  <p>Lumi works fully offline. A few <strong>opt-in</strong> features may make a network request only when you actively use them (for example, an online reference or AI lookup). These send only the query you type — never your baby's stored data — and are off unless you choose them.</p>
+
+  <h2>Sharing &amp; export</h2>
+  <p>You can export or share your data (e.g. a backup file or PDF) using your device's standard share sheet. When you do, you control where it goes. Lumi does not transmit anything on its own.</p>
+
+  <h2>Children's privacy</h2>
+  <p>Lumi is intended for use by <strong>parents and caregivers</strong> to record information about their own child. Because all data is stored locally and nothing is collected by us, no child's data is ever sent to Lumi or any third party.</p>
+
+  <h2>Data retention &amp; deletion</h2>
+  <p>Your data lives on your device for as long as you keep it. You are always in control:</p>
+  <ul>
+    <li>Delete individual entries or a whole baby profile inside the app.</li>
+    <li>Uninstalling Lumi removes all of its local data from your device.</li>
+  </ul>
+  <p>See the <a href="account-deletion.html">Account &amp; Data Deletion</a> page for full steps.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, we'll update this page and the "last updated" date above.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy? Email <a href="mailto:c202604@railtelindia.com">c202604@railtelindia.com</a>.</p>
+
+  <footer>Lumi · Private by design · This page is hosted on GitHub Pages. The app's source remains private.</footer>
+</div>
+</body>
+</html>
